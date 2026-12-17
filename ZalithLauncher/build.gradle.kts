@@ -218,7 +218,7 @@ android {
     }
 
     signingConfigs {
-        create("releaseBuild") {
+        create("debugBuild") {
             storeFile = file("zalith_launcher.jks")
             storePassword = getKeyFromLocal("STORE_PASSWORD", ".store_password.txt")
             keyAlias = "movtery_zalith"
